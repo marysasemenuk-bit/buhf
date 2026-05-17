@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровая Платформа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎮 Игровая Платформа</h1>
+        <p>Выберите игру и начните играть</p>
+    </header>
+
+    <main>
+        <section id="game-selection" class="games-grid">
+            <!-- Карточки игр генерируются через JS -->
+        </section>
+
+        <section id="active-game" class="game-container hidden">
+            <button id="back-btn" class="back-btn">← Назад к играм</button>
+            <h2 id="game-title"></h2>
+            <div id="game-content"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Игровая Платформа. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
